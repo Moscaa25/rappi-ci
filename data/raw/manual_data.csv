@@ -1,0 +1,37 @@
+zona,tipo_zona,plataforma,producto,precio_producto,delivery_fee,service_fee,tiempo_entrega_min,descuento_activo,precio_final,fecha_recoleccion
+Polanco,premium,Rappi,Big Mac,125,32.0,5.0,32,False,162.0,2026-04-01 16:29
+Polanco,premium,Uber Eats,Big Mac,125,29.0,8.75,27,False,162.75,2026-04-01 16:29
+Polanco,premium,DiDi Food,Big Mac,125,13.0,8.75,30,False,146.75,2026-04-01 16:29
+Polanco,premium,Rappi,Coca-Cola 500ml,55,20.0,3.9,32,False,78.9,2026-04-01 16:29
+Polanco,premium,Uber Eats,Coca-Cola 500ml,55,29.0,6.85,27,False,90.85,2026-04-01 16:29
+Polanco,premium,DiDi Food,Coca-Cola 500ml,55,13.0,6.0,30,False,74.0,2026-04-01 16:29
+Polanco,premium,Rappi,Papas fritas,69,32.0,3.9,32,False,104.9,2026-04-01 16:29
+Polanco,premium,Uber Eats,Papas fritas,69,29.0,6.57,27,False,104.57,2026-04-01 16:29
+Polanco,premium,DiDi Food,Papas fritas,69,13.0,6.0,30,False,88.0,2026-04-01 16:29
+Roma Norte,media_alta,Rappi,Big Mac,125,9.0,5.0,32,False,139.0,2026-04-01 16:29
+Roma Norte,media_alta,Uber Eats,Big Mac,125,34.0,11.25,27,False,170.25,2026-04-01 16:29
+Roma Norte,media_alta,DiDi Food,Big Mac,125,13.0,12.5,30,False,150.5,2026-04-01 16:29
+Roma Norte,media_alta,Rappi,Coca-Cola 500ml,55,9.9,3.9,32,False,68.80000000000001,2026-04-01 16:29
+Roma Norte,media_alta,Uber Eats,Coca-Cola 500ml,55,34.0,7.95,22,False,96.95,2026-04-01 16:29
+Roma Norte,media_alta,DiDi Food,Coca-Cola 500ml,55,13.0,6.9,30,False,74.9,2026-04-01 16:29
+Roma Norte,media_alta,Rappi,Papas fritas,69,9.9,3.9,32,False,82.80000000000001,2026-04-01 16:29
+Roma Norte,media_alta,Uber Eats,Papas fritas,69,29.0,6.57,25,False,104.57,2026-04-01 16:29
+Roma Norte,media_alta,DiDi Food,Papas fritas,69,13.0,6.9,41,False,88.9,2026-04-01 16:29
+Iztapalapa,periferica,Rappi,Big Mac,125,9.9,5.0,49,False,139.9,2026-04-01 16:29
+Iztapalapa,periferica,Uber Eats,Big Mac,125,32.0,8.75,27,False,165.75,2026-04-01 16:29
+Iztapalapa,periferica,DiDi Food,Big Mac,125,15.0,8.75,29,False,148.75,2026-04-01 16:29
+Iztapalapa,periferica,Rappi,Coca-Cola 500ml,55,9.0,3.9,49,False,67.9,2026-04-01 16:29
+Iztapalapa,periferica,Uber Eats,Coca-Cola 500ml,55,32.0,7.95,27,False,94.95,2026-04-01 16:29
+Iztapalapa,periferica,DiDi Food,Coca-Cola 500ml,55,15.0,6.0,29,False,76.0,2026-04-01 16:29
+Iztapalapa,periferica,Rappi,Papas fritas,69,9.0,3.9,49,False,81.9,2026-04-01 16:29
+Iztapalapa,periferica,Uber Eats,Papas fritas,69,32.0,7.95,27,False,108.95,2026-04-01 16:29
+Iztapalapa,periferica,DiDi Food,Papas fritas,69,15.0,6.0,29,False,90.0,2026-04-01 16:29
+Polanco,premium,Rappi,Combo Grande (Nuggets+McFlurry+BigMac),367,9.9,20.0,32,False,396.9,2026-04-01 16:29
+Polanco,premium,Uber Eats,Combo Grande (Nuggets+McFlurry+BigMac),367,45.0,25.69,27,False,437.69,2026-04-01 16:29
+Polanco,premium,DiDi Food,Combo Grande (Nuggets+McFlurry+BigMac),367,13.0,25.69,30,False,405.69,2026-04-01 16:29
+Roma Norte,media_alta,Rappi,Combo Grande (Nuggets+McFlurry+BigMac),367,9.9,20.0,32,False,396.9,2026-04-01 16:29
+Roma Norte,media_alta,Uber Eats,Combo Grande (Nuggets+McFlurry+BigMac),367,33.0,25.69,27,False,425.69,2026-04-01 16:29
+Roma Norte,media_alta,DiDi Food,Combo Grande (Nuggets+McFlurry+BigMac),367,13.0,25.69,30,False,405.69,2026-04-01 16:29
+Iztapalapa,periferica,Rappi,Combo Grande (Nuggets+McFlurry+BigMac),367,9.9,20.0,49,False,396.9,2026-04-01 16:29
+Iztapalapa,periferica,Uber Eats,Combo Grande (Nuggets+McFlurry+BigMac),367,32.0,25.69,27,False,424.69,2026-04-01 16:29
+Iztapalapa,periferica,DiDi Food,Combo Grande (Nuggets+McFlurry+BigMac),367,15.0,26.39,29,False,408.39,2026-04-01 16:29
