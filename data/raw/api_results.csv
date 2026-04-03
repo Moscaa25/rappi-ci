@@ -1,10 +1,10 @@
 plataforma,zona,lat,lng,restaurantes_disponibles,status
 Rappi,Polanco (Premium),19.4319,-99.1927,,BLOCKED
-Uber Eats,Polanco (Premium),19.4319,-99.1927,1.0,OK
+Uber Eats,Polanco (Premium),19.4319,-99.1927,0.0,OK
 DiDi Food,Polanco (Premium),19.4319,-99.1927,,BLOCKED
 Rappi,Roma Norte (Media-Alta),19.418,-99.1624,,BLOCKED
-Uber Eats,Roma Norte (Media-Alta),19.418,-99.1624,1.0,OK
+Uber Eats,Roma Norte (Media-Alta),19.418,-99.1624,0.0,OK
 DiDi Food,Roma Norte (Media-Alta),19.418,-99.1624,,BLOCKED
 Rappi,Condesa (Media-Alta),19.4116,-99.1751,,BLOCKED
-Uber Eats,Condesa (Media-Alta),19.4116,-99.1751,1.0,OK
+Uber Eats,Condesa (Media-Alta),19.4116,-99.1751,0.0,OK
 DiDi Food,Condesa (Media-Alta),19.4116,-99.1751,,BLOCKED

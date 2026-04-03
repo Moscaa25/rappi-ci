@@ -249,6 +249,8 @@ if __name__ == "__main__":
     # Cargar datos manuales (Plan B robusto)
     df_manual = get_manual_data()
     df_manual["precio_final"] = df_manual["precio_producto"] + df_manual["delivery_fee"] + df_manual["service_fee"]
+    df_manual["source"] = "manual"
+    df_api["source"] = df_api["status"].apply(lambda x: "automated" if x == "OK" else "blocked")
     df_manual["fecha_recoleccion"] = datetime.now().strftime('%Y-%m-%d %H:%M')
     df_manual.to_csv("data/raw/manual_data.csv", index=False)
     print(f"✅ Datos manuales guardados: {len(df_manual)} registros")
